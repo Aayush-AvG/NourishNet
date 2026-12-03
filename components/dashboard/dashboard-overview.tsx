@@ -1501,6 +1501,35 @@ export default function DashboardOverview({
         </div>
       </section>
 
+            {/* PRIMARY DASHBOARD ACTION */}
+
+      {(data.role === "food_donor" ||
+        data.role === "food_recipient") && (
+        <section className="flex flex-wrap items-center gap-3">
+          {data.role === "food_donor" && (
+            <Link
+              href="/dashboard/donations/new"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#315c3d] px-5 py-3 text-xs font-bold text-white shadow-sm transition hover:bg-[#274b32]"
+            >
+              <Package size={16} />
+              Create a donation
+              <ArrowUpRight size={15} />
+            </Link>
+          )}
+
+          {data.role === "food_recipient" && (
+            <Link
+              href="/dashboard/requests/new"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#315c3d] px-5 py-3 text-xs font-bold text-white shadow-sm transition hover:bg-[#274b32]"
+            >
+              <CalendarClock size={16} />
+              Create a food request
+              <ArrowUpRight size={15} />
+            </Link>
+          )}
+        </section>
+      )}
+
       {/* IMPACT METRICS */}
 
       <section>
