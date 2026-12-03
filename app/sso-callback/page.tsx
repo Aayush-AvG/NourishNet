@@ -29,7 +29,7 @@ export default function SSOCallbackPage() {
           <span className="sso-waiting__mark">
             <Leaf size={19} strokeWidth={1.6} />
           </span>
-          <span>Food<span className="sso-waiting__accent">Loop.</span></span>
+          <span>Nourish<span className="sso-waiting__accent">Net.</span></span>
         </div>
 
         <div className="sso-waiting__illustration" aria-hidden="true">

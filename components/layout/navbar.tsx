@@ -106,9 +106,9 @@ if (isAuthRoute || isDashboardRoute) return null;
         <Link
           href="/"
           className="shrink-0 text-[21px] font-extrabold text-[#284b34]"
-          aria-label="NourishNetet home"
+          aria-label="NourishNet home"
         >
-          Food<span className="text-[#d58a52]">Loop.</span>
+          Nourish<span className="text-[#d58a52]">Net.</span>
         </Link>
 
         <div
@@ -166,7 +166,7 @@ if (isAuthRoute || isDashboardRoute) return null;
                 href="/auth?mode=register"
                 className="whitespace-nowrap rounded-[14px] border border-[#426b4c] bg-[#426b4c] px-4 py-3 text-[13px] font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#284b34] sm:px-5"
               >
-                Join the loop +
+                Join the Chain +
               </Link>
             </>
           )}

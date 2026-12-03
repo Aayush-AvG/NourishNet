@@ -30,7 +30,7 @@ type Props = {
   ) => void;
 };
 
-const VIDEO_ELEMENT_ID = "foodloop-volunteer-qr-preview";
+const VIDEO_ELEMENT_ID = "NourishNet-volunteer-qr-preview";
 
 function createCanvasFromImage(
   image: HTMLImageElement,
@@ -676,7 +676,7 @@ export default function VolunteerQrScanner({
 
         <footer className="shrink-0 border-t border-[#e7ecdf] bg-[#fbfcf8] px-5 py-3">
           <p className="text-center text-[9px] text-[#98a18f]">
-            FoodLoop · One-time QR verification
+            NourishNet · One-time QR verification
           </p>
         </footer>
       </section>

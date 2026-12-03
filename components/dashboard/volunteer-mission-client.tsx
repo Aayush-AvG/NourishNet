@@ -570,7 +570,7 @@ export default function VolunteerMissionClient({
 
             <div className="min-w-0">
               <p className="truncate text-[9px] font-extrabold uppercase tracking-[1px] text-[#91a08d]">
-                FOODLOOP MISSION
+                NourishNet MISSION
               </p>
 
               <p className="truncate text-xs font-extrabold text-[#35533b]">

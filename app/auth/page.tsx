@@ -380,7 +380,7 @@ export default function AuthPage() {
             <span className="share-brand__mark">
               <Leaf size={17} strokeWidth={1.7} />
             </span>
-            <span>Food<span className="share-brand__dot">Loop.</span></span>
+            <span>Nourish<span className="share-brand__dot">Net.</span></span>
           </a>
 
           <div className="share-story__copy">
