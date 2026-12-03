@@ -618,7 +618,7 @@
           <section id="roles" className="mx-auto w-[90%] max-w-[1120px] scroll-mt-24 py-16 md:py-[90px]">
             <SectionHeading
               eyebrow="Choose your role"
-              title="Three ways to join the loop."
+              title="Three ways to join the Chain."
               text="Whether you have food to share, need a meal, or simply have time to give, there's a place for you here."
             />
 
@@ -711,7 +711,7 @@
           {/* ---------- JOIN: FORMS + FEEDS ---------- */}
           <section id="join" className="mx-auto w-[90%] max-w-[1120px] scroll-mt-24 py-16 md:py-[90px]">
             <SectionHeading
-              eyebrow="Be part of the loop"
+              eyebrow="Be part of the Chain"
               title="Share food. Receive help. Volunteer."
               text="Pick how you want to take part and add your contribution to the NourishNet community."
             />
@@ -1308,7 +1308,7 @@
         <footer className="mt-10 border-t border-[#506e50]/10 py-9 pb-24 md:pb-9">
           <div className="mx-auto flex w-[90%] max-w-[1120px] flex-wrap items-center justify-between gap-5">
             <a href="#home" className="text-[21px] font-extrabold text-[#284b34]">
-              Food<span className="text-[#d58a52]">Loop.</span>
+              Nourish<span className="text-[#d58a52]">Net.</span>
             </a>
             <p className="text-xs text-[#788579]">Made with 💚 for a world with less food waste.</p>
             <p className="text-xs text-[#788579]">© 2026 NourishNet Demo</p>

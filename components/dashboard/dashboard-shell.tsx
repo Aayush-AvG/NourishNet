@@ -118,7 +118,7 @@ export default function DashboardShell({
               <Leaf size={21} />
             </span>
             <span className="text-[22px] font-extrabold tracking-tight text-[#284b34]">
-              Food<span className="text-[#d58a52]">Loop.</span>
+              Nourish<span className="text-[#d58a52]">Net.</span>
             </span>
           </Link>
 
