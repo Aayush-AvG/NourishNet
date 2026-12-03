@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="440" viewBox="0 0 1400 440" role="img" aria-labelledby="title desc">
+<title id="title">NourishNet — Good food. Better tomorrow.</title>
+<desc id="desc">A warm green and cream banner with an illustrated leaf and connected community nodes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#183f2a"/><stop offset="1" stop-color="#315f3e"/></linearGradient>
+  <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8e8c9"/><stop offset="1" stop-color="#8eaf7d"/></linearGradient>
+</defs>
+<rect width="1400" height="440" rx="30" fill="url(#bg)"/>
+<circle cx="1190" cy="70" r="210" fill="#ffffff" opacity=".045"/>
+<circle cx="1320" cy="370" r="170" fill="#ffffff" opacity=".04"/>
+<path d="M1010 320 C1055 220 1110 150 1235 118 C1230 245 1168 328 1010 320Z" fill="url(#leaf)" opacity=".95"/>
+<path d="M1018 316 C1080 258 1144 197 1227 127" fill="none" stroke="#315f3e" stroke-width="8" stroke-linecap="round"/>
+<path d="M1092 250 L1082 190 M1144 203 L1201 209 M1060 282 L1122 292" fill="none" stroke="#315f3e" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+<g fill="#dce9d2" opacity=".9"><circle cx="930" cy="115" r="9"/><circle cx="1290" cy="165" r="7"/><circle cx="940" cy="350" r="6"/><circle cx="1260" cy="350" r="10"/></g>
+<g stroke="#dce9d2" stroke-width="2" opacity=".35"><path d="M930 115 L1040 165 L1130 95"/><path d="M940 350 L1050 300 L1260 350"/></g>
+<text x="100" y="155" fill="#d8e8c9" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="6">FOOD RESCUE • COMMUNITY • IMPACT</text>
+<text x="94" y="255" fill="#fffdf5" font-family="Georgia,serif" font-size="92" font-weight="700">NourishNet</text>
+<text x="102" y="316" fill="#e3eadc" font-family="Arial,Helvetica,sans-serif" font-size="29">Good food. Better tomorrow.</text>
+<rect x="102" y="354" width="270" height="4" rx="2" fill="#d8e8c9" opacity=".8"/>
+</svg>
