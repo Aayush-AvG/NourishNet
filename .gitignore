@@ -1,0 +1,11 @@
+﻿node_modules/
+.next/
+.vercel/
+build/
+out/
+tsconfig.tsbuildinfo
+migration-log.txt
+
+# Environment secrets
+.env*
+!.env.example

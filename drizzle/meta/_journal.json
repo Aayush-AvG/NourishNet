@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796189341065,
+      "tag": "0000_ancient_alex_power",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796210438362,
+      "tag": "0001_unknown_the_executioner",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796216236723,
+      "tag": "0002_happy_scourge",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796217975777,
+      "tag": "0003_NourishNet_request_and_donation_details",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796226126453,
+      "tag": "0004_community_request_dismissals",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796232293925,
+      "tag": "0005_direct_request_acceptance",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796237893310,
+      "tag": "0006_volunteer_job_dismissals",
+      "breakpoints": true
+    }
+  ]
+}
